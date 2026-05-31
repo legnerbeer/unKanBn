@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "unKanBn"
-version = "0.0.1"
+version = "0.0.2"
 authors = [
   { name="legner.beer", email="hi@legner.beer" },
 ]
